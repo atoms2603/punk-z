@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 420b6623b4cbeab4d8af3245e539cba3, type: 3}
+  m_Name: InputBindings
+  m_EditorClassIdentifier: 
+  bindings:
+  - action: 2
+    key: 97
+  - action: 3
+    key: 100
+  - action: 0
+    key: 119
+  - action: 1
+    key: 115
+  - action: 10
+    key: 27
+  - action: 101
+    key: 32
+  - action: 100
+    key: 323
+  - action: 102
+    key: 101
+  - action: 11
+    key: 9
+  - action: 103
+    key: 324

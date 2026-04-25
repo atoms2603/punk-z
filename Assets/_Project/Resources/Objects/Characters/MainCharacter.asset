@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec4595f7055f1441b6f7273192717f1, type: 3}
+  m_Name: MainCharacter
+  m_EditorClassIdentifier: 
+  moveSpeed: 5
+  dashSpeed: 5
+  dashCooldown: 1
+  combos:
+  - name: 1
+    damage: 1
+    duration: 1
+    hitRange: 1
+  - name: 2
+    damage: 2
+    duration: 1
+    hitRange: 1
+  - name: 3
+    damage: 3
+    duration: 1
+    hitRange: 1
+  maxHP: 100
+  prefab: {fileID: 223378548517352912, guid: 288dd65131b206448b5d6bd98e099c4c, type: 3}

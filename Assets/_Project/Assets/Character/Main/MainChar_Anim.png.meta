@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: fcdf22ea802edfc41ad84fa36f275eee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5646644943120241177
+    second: MainChar_Anim_0
+  - first:
+      213: -3916880414915782690
+    second: MainChar_Anim_1
+  - first:
+      213: -7585168231315205988
+    second: MainChar_Anim_2
+  - first:
+      213: 5288678735583004859
+    second: MainChar_Anim_3
+  - first:
+      213: -7775897515298246900
+    second: MainChar_Anim_4
+  - first:
+      213: 3727347285217228870
+    second: MainChar_Anim_5
+  - first:
+      213: -7240452489261581945
+    second: MainChar_Anim_6
+  - first:
+      213: -4512227191347845925
+    second: MainChar_Anim_7
+  - first:
+      213: 4001164904951462351
+    second: MainChar_Anim_8
+  - first:
+      213: 4336961644162460572
+    second: MainChar_Anim_9
+  - first:
+      213: -1233324967573981737
+    second: MainChar_Anim_10
+  - first:
+      213: 7763471164763250565
+    second: MainChar_Anim_11
+  - first:
+      213: -4757112632935647943
+    second: MainChar_Anim_12
+  - first:
+      213: 1044206439619503381
+    second: MainChar_Anim_13
+  - first:
+      213: 3176610258846923927
+    second: MainChar_Anim_14
+  - first:
+      213: -2225707605621619997
+    second: MainChar_Anim_15
+  - first:
+      213: 7779232385073279527
+    second: MainChar_Anim_16
+  - first:
+      213: -4741021364380536230
+    second: MainChar_Anim_17
+  - first:
+      213: 8126959131865995694
+    second: MainChar_Anim_18
+  - first:
+      213: -1711891654368828711
+    second: MainChar_Anim_19
+  - first:
+      213: 6776016345192626244
+    second: MainChar_Anim_20
+  - first:
+      213: -6566499104136942408
+    second: MainChar_Anim_21
+  - first:
+      213: -6153451809920113127
+    second: MainChar_Anim_22
+  - first:
+      213: -5034691326006581359
+    second: MainChar_Anim_23
+  - first:
+      213: -7118523941170826407
+    second: MainChar_Anim_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MainChar_Anim_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 240
+        width: 51
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912107798a9ec5e40800000000000000
+      internalID: 5646644943120241177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 216
+        width: 79
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed79241e30274a9c0800000000000000
+      internalID: -3916880414915782690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_2
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 216
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9011ea7ea11cb690800000000000000
+      internalID: -7585168231315205988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_3
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 227
+        width: 58
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb846951a49256940800000000000000
+      internalID: 5288678735583004859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_4
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 225
+        width: 64
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f2ec68866761490800000000000000
+      internalID: -7775897515298246900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_5
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 226
+        width: 87
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648b3e98b923ab330800000000000000
+      internalID: 3727347285217228870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_6
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 196
+        width: 59
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789787492deb48b90800000000000000
+      internalID: -7240452489261581945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_7
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 243
+        width: 52
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd46ad9b6495161c0800000000000000
+      internalID: -4512227191347845925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_8
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 196
+        width: 52
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9346f284ef68730800000000000000
+      internalID: 4001164904951462351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 133
+        width: 96
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b2ccc13abff2c30800000000000000
+      internalID: 4336961644162460572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_10
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 140
+        width: 124
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5f127f97952eee0800000000000000
+      internalID: -1233324967573981737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_11
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 79
+        width: 145
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f93b744e36dbb60800000000000000
+      internalID: 7763471164763250565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_12
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 140
+        width: 75
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935f85db3475bfdb0800000000000000
+      internalID: -4757112632935647943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_13
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 122
+        width: 83
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51522b17934cd7e00800000000000000
+      internalID: 1044206439619503381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_14
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 122
+        width: 62
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cbe643336951c20800000000000000
+      internalID: 3176610258846923927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_15
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 122
+        width: 45
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2c90999b2bc11e0800000000000000
+      internalID: -2225707605621619997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_16
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 129
+        width: 69
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722f18953a265fb60800000000000000
+      internalID: 7779232385073279527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_17
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 129
+        width: 35
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a527f872032843eb0800000000000000
+      internalID: -4741021364380536230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 130
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea95dfe9542c8c070800000000000000
+      internalID: 8126959131865995694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_19
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1
+        width: 154
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2e36f3c932e38e0800000000000000
+      internalID: -1711891654368828711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_20
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 67
+        width: 106
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448727f07fe390e50800000000000000
+      internalID: 6776016345192626244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_21
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 68
+        width: 96
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc2ff70bdb1fd4a0800000000000000
+      internalID: -6566499104136942408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_22
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 2
+        width: 137
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9162a376e2c8a9aa0800000000000000
+      internalID: -6153451809920113127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_23
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 68
+        width: 100
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19723a7f9ee212ab0800000000000000
+      internalID: -5034691326006581359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainChar_Anim_24
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1
+        width: 153
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9533669e03ce53d90800000000000000
+      internalID: -7118523941170826407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MainChar_Anim_0: 5646644943120241177
+      MainChar_Anim_1: -3916880414915782690
+      MainChar_Anim_10: -1233324967573981737
+      MainChar_Anim_11: 7763471164763250565
+      MainChar_Anim_12: -4757112632935647943
+      MainChar_Anim_13: 1044206439619503381
+      MainChar_Anim_14: 3176610258846923927
+      MainChar_Anim_15: -2225707605621619997
+      MainChar_Anim_16: 7779232385073279527
+      MainChar_Anim_17: -4741021364380536230
+      MainChar_Anim_18: 8126959131865995694
+      MainChar_Anim_19: -1711891654368828711
+      MainChar_Anim_2: -7585168231315205988
+      MainChar_Anim_20: 6776016345192626244
+      MainChar_Anim_21: -6566499104136942408
+      MainChar_Anim_22: -6153451809920113127
+      MainChar_Anim_23: -5034691326006581359
+      MainChar_Anim_24: -7118523941170826407
+      MainChar_Anim_3: 5288678735583004859
+      MainChar_Anim_4: -7775897515298246900
+      MainChar_Anim_5: 3727347285217228870
+      MainChar_Anim_6: -7240452489261581945
+      MainChar_Anim_7: -4512227191347845925
+      MainChar_Anim_8: 4001164904951462351
+      MainChar_Anim_9: 4336961644162460572
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
